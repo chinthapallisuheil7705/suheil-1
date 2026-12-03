@@ -52,13 +52,13 @@ const DEFAULT_NOTES: NoteData[] = [
   {
     "id": "n2",
     "title": "02",
-    "text": "Is butterfly ki tarah meri har khushi ka raasta bhi aakhir tum tak hi aakar rukta hai, Sweety. 🫶",
+    "text": "Is butterfly ki tarah meri har khushi ka raasta bhi aakhir tum tak hi aakar rukta hai, Bubu. 🫶",
     "accent": "#C9A15E"
   },
   {
     "id": "n3",
     "title": "03",
-    "text": "Tumne butterfly ko touch kiya... aur meri heartbeat phir se skip kar gayi, my beautiful girl. 😭❤️",
+    "text": "Tumne butterfly ko touch kiya... aur meri heartbeat phir se skip kar gayi, my beautiful girl(Nanna). 😭❤️",
     "accent": "#7E9C68"
   },
   {
@@ -70,7 +70,7 @@ const DEFAULT_NOTES: NoteData[] = [
   {
     "id": "n5",
     "title": "05",
-    "text": "Happy Birthday to my favorite girl in the world! You own my whole heart forever, Sweety. 🦋✨",
+    "text": "Happy Birthday to my favorite girl in the world! You own my whole heart forever, Likhi. 🦋✨",
     "accent": "#7C8FA6"
   }
 ];
